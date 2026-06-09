@@ -1,0 +1,19 @@
+{
+  "name": "Daily Brew & Bake",
+  "short_name": "Daily Brew",
+  "description": "Your cozy matcha productivity journal",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF7F2",
+  "theme_color": "#3D9E22",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

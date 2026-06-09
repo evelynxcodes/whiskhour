@@ -16,9 +16,13 @@ const playfair = Playfair_Display({
 
 export const metadata: Metadata = {
   title: 'Daily Brew & Bake — Your Cozy Productivity Journal',
-  description:
-    'A warm, matcha-inspired journal where you brew your focus in the morning and bake in reflection at night. Track tasks, log moods, and collect daily quotes.',
-  keywords: ['productivity', 'journal', 'mood tracker', 'tasks', 'matcha', 'cozy'],
+  description: 'A warm, matcha-inspired journal for tasks, moods, and daily quotes.',
+  manifest: '/manifest.json',
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: 'default',
+    title: 'Daily Brew & Bake',
+  },
 };
 
 export default function RootLayout({
@@ -28,6 +32,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${nunito.variable} ${playfair.variable} h-full`}>
+      <head>
+        <meta name="theme-color" content="#3D9E22" />
+        <link rel="apple-touch-icon" href="/icon.png" />
+      </head>
       <body className="min-h-full antialiased">{children}</body>
     </html>
   );
