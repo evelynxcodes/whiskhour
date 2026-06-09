@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-matcha-50: #F0F5EE;
+  --color-matcha-100: #DCE9D8;
+  --color-matcha-200: #7EC865;
+  --color-matcha-300: #5AB040;
+  --color-matcha-400: #3D9E22;
+  --color-matcha-500: #2E8018;
+  --color-matcha-600: #246014;
+  --color-cream-50: #FDFCFA;
+  --color-cream-100: #FAF7F2;
+  --color-cream-200: #F7F2E8;
+  --color-cream-300: #EDE4D4;
+  --color-gold-300: #E8C080;
+  --color-gold-400: #D9A25F;
+  --color-gold-500: #C8883A;
+  --color-charcoal: #2F2F2F;
+  --font-display: var(--font-playfair);
+  --font-sans: var(--font-nunito);
+}
+
+:root {
+  --background: #FAF7F2;
+  --foreground: #2F2F2F;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-nunito), "Nunito", system-ui, sans-serif;
+}
+
+/* Subtle grain texture */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.018;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-size: 300px 300px;
+}
+
+/* Typography */
+.font-display {
+  font-family: var(--font-playfair), "Playfair Display", Georgia, serif;
+}
+
+/* Focus ring */
+*:focus-visible {
+  outline: 2px solid #3D9E22;
+  outline-offset: 2px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9C8B8;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C4A882;
+}
